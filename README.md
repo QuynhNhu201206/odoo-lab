@@ -15,19 +15,12 @@ Ai tải repo về cũng có thể dựng lại hệ thống giống hệt nhau.
 
 
 | Thứ | Vì sao |
-
 |---|---|
-
 | `compose.yaml` | Bảo Docker dựng Odoo và database. Có file này là chạy lại được hệ thống. |
-
 | `.env.example` | File cấu hình mẫu, mật khẩu chỉ là chữ giả. |
-
 | `config/odoo.conf.example` | File cấu hình Odoo mẫu, cũng chỉ có mật khẩu giả. |
-
 | `addons/` | Chứa các module mình tự viết (Lab Equipment, Sales Extension). Đây là code quan trọng nhất. |
-
 | `docs/` | Tài liệu, kịch bản test. |
-
 | `.gitignore` | Danh sách những thứ không cho lên git. |
 
 
@@ -37,15 +30,10 @@ Ai tải repo về cũng có thể dựng lại hệ thống giống hệt nhau.
 
 
 | Thứ | Vì sao |
-
 |---|---|
-
 | `.env` và `config/odoo.conf` (bản thật) | Chứa mật khẩu thật, lên git là bị lộ. |
-
 | Database và filestore | Đây là dữ liệu chạy của Odoo, nằm trong Docker volume. Có thể chứa dữ liệu thật và rất nặng. |
-
 | `backups/`, `*.sql`, `*.dump` | File sao lưu, có thể chứa dữ liệu thật. |
-
 | `__pycache__/`, `*.pyc` | File rác Python tự sinh ra. |
 
 
